@@ -29,7 +29,7 @@ def Lorentz_LeviCivita(mu,nu,rho,sig):
     return -sp.LeviCivita(mu,nu,rho,sig)
 
 # ---------------------------------------------------------
-# Verification of Hodge dual identity in equation 2.2.11
+# Verification of Hodge dual identity in equation 2.2.10
 # ---------------------------------------------------------
 
 p0, p1, p2, p3 = sp.symbols("p0 p1 p2 p3", real=True)

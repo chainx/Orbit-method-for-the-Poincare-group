@@ -58,7 +58,7 @@ def simplify(expr):
     return sp.simplify(sp.together(expr))
 
 # --------------------------------------------------------------------------------------------
-# Verification of Pauli-Lubanski vectors for f_(m,s), f_(+,s) and f_(-,s) in equation 2.2.8
+# Verification of Pauli-Lubanski vectors for f_(m,s), f_(+,s) and f_(-,s) in equation 2.2.13
 # --------------------------------------------------------------------------------------------
 
 η = sp.diag(1,-1,-1,-1) # Minkowski metric

@@ -30,25 +30,25 @@ This file summarizes which scripts in this repository verify which calculations 
 
 - `pauli_lubanski_vector.py`
   Verifies several spin/momentum identities used in sections **2.2** and **2.3.1**:
-  - the Pauli-Lubanski vectors in equation **(2.2.8)** for the reference dual Lie algebra elements,
+  - the Pauli-Lubanski vectors in equation **(2.2.13)** for the reference dual Lie algebra elements,
   - equation **(2.3.38)**: the 4-vector corresponding to $\sqrt{p}$,
   - eqaution **(2.3.28)**: the 3-vector s corresponding to the rest frame spinor u,
   - equation **(2.3.29)**: the Pauli-Lubanski pseudovector W expressed in terms of p and s.
 
 - `hodge_dual.py`
   Verifies tensor and spinor identities used in the appendices and in the derivation of the massive spin formulas:
-  - equation **(2.2.11)**: the Lorentzian Hodge-dual identity $\ast(p \wedge \ast(p \wedge W)) = \eta(p,p)W - \eta(p,W)p$,
+  - equation **(2.2.10)**: the Lorentzian Hodge-dual identity $\ast(p \wedge \ast(p \wedge W)) = \eta(p,p)W - \eta(p,W)p$,
   - equation **(A.27)**: the spinor form of the Levi-Civita tensor,
   - and the that the hodge star eigenvalue of $\Phi_{(AB)} \epsilon_{\dot{A}\dot{B}}$ is $-i$.
   The latter two are directly relevant to the proof machinery behind **Lemma A.8**, which proves equation **(2.3.8)**.
 
 - `spinor_identity.py`
-  Verifies eqation **(2.4.20)** which is an auxiliary Pauli-matrix / epsilon-tensor identity used to compute the differential form which defines the measure for the Hermitian inner product for massless representations.
+  Verifies equation **(2.4.23)** which is an auxiliary Pauli-matrix / epsilon-tensor identity used to compute the differential form which defines the measure for the Hermitian inner product for massless representations.
 
 ## Discrete symmetries and double covers
 
 - `discrete_transformations.py`
-  Verifies the parity, time-reversal (derived in **Lemma 2.19**), and gauge-transformation formulas (derived in proof of **Theorem 2.23**) in the $(p,z,\epsilon)$ variables. In particular, it checks the square/commutation relations of the discrete generators. It also checks the gauge-fixed parity action that feeds into the parity-equivariance discussion in equation **(2.4.10)**.
+  Verifies the parity, time-reversal (derived in **Lemma 2.19**), and gauge-transformation formulas (derived in proof of **Theorem 2.25**) in the $(p,z,\epsilon)$ variables. In particular, it checks the square/commutation relations of the discrete generators. It also checks the gauge-fixed parity action that feeds into the parity-equivariance discussion in equation **(2.4.10)**.
 
 ## Action principle
 

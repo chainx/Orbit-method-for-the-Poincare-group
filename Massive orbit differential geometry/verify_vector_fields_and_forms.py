@@ -1,5 +1,3 @@
-from performance_benchmarking import compute_time_elapsed
-
 from massive_orbits_dg import (
     C, sp, η, ε, 
     dot, sigma, decompose, apply_vf, simplify_onshell, simplify_vf, construct_Lambda_cols,
@@ -9,6 +7,7 @@ from massive_orbits_dg import (
     dp, dq, dz, dzb,
     w, wb, z, zb, λ,
 )
+from performance_benchmarking import compute_time_elapsed
 
 VERBOSE = False # Prints time to execute each test
 

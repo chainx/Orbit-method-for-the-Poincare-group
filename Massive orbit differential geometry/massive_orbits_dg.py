@@ -1,3 +1,9 @@
+from pathlib import Path
+import sys
+
+# Allow the verification scripts to run directly from a checkout.
+sys.path.append(str(Path(__file__).resolve().parents[1]))
+
 from performance_benchmarking import compute_time_elapsed
 from functools import lru_cache
 

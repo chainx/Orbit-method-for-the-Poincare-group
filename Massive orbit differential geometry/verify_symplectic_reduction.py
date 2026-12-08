@@ -1,11 +1,10 @@
-from performance_benchmarking import compute_time_elapsed
-
 from massive_orbits_dg import (
     C, coords, coord_to_plain_map, decompose,
     sigma, sp, I, sqrt2, η, ε,
     p0, p1, p2, p3, z0, z1, zb0, zb1,
     m, ε_P, ε_T,
 )
+from performance_benchmarking import compute_time_elapsed
 from verify_vector_fields_and_forms import Θ_T0, Θ_J3, V_T0, V_J3, s
 
 # Extend the actual potential from the table by m -> sqrt(p_μ p^μ).

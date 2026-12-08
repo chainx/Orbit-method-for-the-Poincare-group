@@ -1,11 +1,10 @@
-from performance_benchmarking import compute_time_elapsed
-
 from massive_orbits_dg import (
     dot, sigma, simplify_onshell,
     sp, I, sqrt2, η, ε,
     p0, p1, p2, p3, q0, q1, q2, q3,
     m, s, ε_P, ε_T,
 )
+from performance_benchmarking import compute_time_elapsed
 
 θ, χ0, χ1 = sp.symbols("θ χ0 χ1", real=True)
 coords = [p0, p1, p2, p3, q0, q1, q2, q3, θ, χ0, χ1]
